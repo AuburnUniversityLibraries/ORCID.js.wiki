@@ -77,9 +77,9 @@ Now, each LibGuides profile will show a blank "My Works" section.
 
 ## Step 4: Add ORCID script to individual pages
 
-The final step must be performed by each person with a LibGuides profile. In order to display the works on a profile, the startup script containing that user's ORCID ID must be added.
+The final step must be performed by each person with a LibGuides profile. In order to display the works on a profile, the startup script containing that user's ORCID ID must be added. This step can be done by users without full Admin rights.
 
-In the Springshare admin screens:
+In the Springshare configuration screens:
 
 * Choose LibApps from the top-right dropdown
 * Click "My Profile" at the top Admin nav
