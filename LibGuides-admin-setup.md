@@ -81,7 +81,7 @@ The final step must be performed by each person with a LibGuides profile. In ord
 
 In the Springshare configuration screens:
 
-* Choose LibApps from the top-right dropdown
+* Choose LibApps from the top-left dropdown
 * Click "My Profile" at the top Admin nav
 * Under the "Widgets" section at the bottom of this page, click the link next to "Other Widget Code"
 
