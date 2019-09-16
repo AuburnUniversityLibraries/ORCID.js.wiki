@@ -34,9 +34,9 @@ https://raw.githubusercontent.com/ORCID/bibtexParseJs/master/bibtexParse.js
 
 ORCID and LibGuides
 
-You'll need to be logged into the LibGuides Admin screens to make these changes.
+You'll need to be logged into the Springshare Admin screens to make these changes.
 
-* Under Libguides,
+* Set the top-left dropdown to LibGuides
 * Admin dropdown at the top of the page
 * Look & Feel
 * click the tab Custom JS/CSS
