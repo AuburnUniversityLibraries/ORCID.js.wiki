@@ -94,7 +94,7 @@ Paste this script into the "Other Widget Code" section:
 
 Be sure to edit in the correct ORCID number to replace the XXXX's. Then click the Blue Check button to save.
 
-Now when viewing your LibGuides profile you'll see publications under your "My Works" section as pulled from citations listed at ORCID.
+Now when viewing your LibGuides profile you'll see publications under your "My Works" section as pulled from citations listed at ORCID. Also the ORCID icon, ID, and link will appear inside the profile_box section (usually below the profile image).
 
 ## Step 5: Data cleaning
 
