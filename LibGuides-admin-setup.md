@@ -22,7 +22,7 @@ This ORCID script can be used on third party sites that allow adding js and html
 
 ## Step 1: Download scripts
 
-First download a copy of the javascript files you'll need.
+First download a copy of the javascript files you'll need. The main script is orcid.js:
 
 https://raw.githubusercontent.com/AuburnUniversityLibraries/ORCID.js/master/orcid.js
 
