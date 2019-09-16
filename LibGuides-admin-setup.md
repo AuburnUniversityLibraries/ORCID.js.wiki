@@ -7,7 +7,7 @@ https://github.com/AuburnUniversityLibraries/ORCID.js/blob/master/index.html
 Note these three fundamental components:
 
 * script tags in the header for orcid.js (and bibtexParse.js if using BibTex style citations)
-* div tags that start empty but are filled in with ORCID data after the page loads
+* div tags myORCIDLink and myORCIDWorks that start empty but are filled in with ORCID data after the page loads
 * script tags that contain "showORCIDProfile" and the user's ORCID number
 
 If you're creating a page from scratch that will use these elements, the best practices location for these components are:
