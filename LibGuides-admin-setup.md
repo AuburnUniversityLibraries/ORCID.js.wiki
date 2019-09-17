@@ -73,4 +73,6 @@ This system uses ORCID's public API. No special developer access is required. Ho
 
 There are many citation styles supported by ORCID besides plain/freeform text and BibTex. If your librarians prefer a different format, additional or alternate scripts will be required.
 
+Check the in-browser javascript console on your LibGuides profile page to see warnings and errors that may help troubleshoot citation data.
+
 Our solution is a barebones script for displaying ORCID Works. Note that ORCID offers APIs for several data sets besides Works/Publications. Many additional and robust solutions can be found at ORCID's github: https://github.com/ORCID/
