@@ -26,5 +26,3 @@ Now when viewing your LibGuides profile you'll see publications under your "My W
 ## Step 2: Data cleaning
 
 Some works may be missing citation info, which may cause it to fail to display in the My Works list. Users are encouraged to log into their ORCID profiles at orcid.org and edit citations so that they are up to date.
-
-Check the in-browser javascript console on your LibGuides profile page to see warnings and errors that may help troubleshoot citation data.
