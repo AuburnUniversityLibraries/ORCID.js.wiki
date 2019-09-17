@@ -1,22 +1,8 @@
 This walkthrough will help you set up the basic requirements to enable ORCID profiles on LibGuides.
 
-First, refer to this index.html example which serves as a barebones "Hello World" style demo:
+Before performing these steps, we recommend reviewing the basics of how the script is set up on a barebones html page: [[Basic Example]]
 
-https://github.com/AuburnUniversityLibraries/ORCID.js/blob/master/index.html
-
-Note these three fundamental components:
-
-* script tags in the header for orcid.js (and bibtexParse.js if using BibTex style citations)
-* div tags myORCIDLink and myORCIDWorks that start empty but are filled in with ORCID data after the page loads
-* script tags that contain "showORCIDProfile" and the user's ORCID number
-
-If you're creating a page from scratch that will use these elements, the best practices location for these components are:
-
-* The script tags with src= files belong inside the page's head section
-* The empty divs go inside the body section, wherever you want those data elements to appear on the page
-* The script with "showORCIDProfile" comes last, preferably right before the closing body tag
-
-This ORCID script can be used on third party sites that allow adding js and html customizations in those page sections.
+This ORCID script can be used on third party sites that allow adding js and html customizations in those page sections. In this example we'll install the requirements on LibGuides for use on profile pages.
 
 # LibGuides setup
 
@@ -75,32 +61,11 @@ Next, to enable this new template, expand the above "Layout Options for Profile 
 
 Now, each LibGuides profile will show a blank "My Works" section.
 
-## Step 4: Add ORCID script to individual pages
+## Step 4: Scripts uploaded for each profile
 
-The final step must be performed by each person with a LibGuides profile. In order to display the works on a profile, the startup script containing that user's ORCID ID must be added. This step can be done by users without full Admin rights.
+Each user with a public profile will now need to add a script to their page to take advantage of the My Works section.
 
-In the Springshare configuration screens:
-
-* Choose LibApps from the top-left dropdown
-* Click "My Profile" at the top Admin nav
-* Under the "Widgets" section at the bottom of this page, click the link next to "Other Widget Code"
-
-Paste this script into the "Other Widget Code" section:
-
-    <div id="myORCIDLink"></div>
-    <script>
-      showORCIDProfile("XXXX-XXXX-XXXX-XXXX", "myORCIDLink", "myORCIDWorks");
-    </script>
-
-Be sure to edit in the correct ORCID number to replace the XXXX's. Then click the Blue Check button to save.
-
-Now when viewing your LibGuides profile you'll see publications under your "My Works" section as pulled from citations listed at ORCID. Also the ORCID icon, ID, and link will appear inside the profile_box section (usually below the profile image).
-
-## Step 5: Data cleaning
-
-Some works may be missing citation info, which may cause it to fail to display in the My Works list. Users are encouraged to log into their ORCID profiles at orcid.org and edit citations so that they are up to date.
-
-Check the in-browser javascript console on your LibGuides profile page to see warnings and errors that may help troubleshoot citation data.
+See [[LibGuides individual profile setup]]
 
 # Caveats
 
